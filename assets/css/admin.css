@@ -1,0 +1,63 @@
+.wrap.elooc-wrap {
+	margin: 20px 20px 20px 20px;
+}
+
+.elooc-wrap .elooc-card {
+	background: #fff;
+	color: #1d2327;
+	border: 1px solid #c3c4c7;
+	padding: 4px 20px 16px;
+	margin: 16px 0;
+	max-width: 900px;
+}
+
+.elooc-wrap .elooc-status {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 3px;
+	font-weight: 600;
+}
+
+.elooc-wrap .elooc-ok {
+	background: #edfaef;
+	color: #00450c;
+}
+
+.elooc-wrap .elooc-bad {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.elooc-wrap .elooc-warn {
+	background: #fcf9e8;
+	color: #614900;
+}
+
+.elooc-wrap table.elooc-table td,
+.elooc-wrap table.elooc-table th {
+	padding: 6px 10px 6px 0;
+	text-align: left;
+	vertical-align: top;
+}
+
+.elooc-wrap pre.elooc-code {
+	background: #f6f7f7;
+	color: #1d2327;
+	padding: 10px;
+	overflow: auto;
+	margin: 8px 0;
+}
+
+.elooc-wrap .elooc-off {
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.elooc-wrap .elooc-dot {
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	margin-left: 6px;
+	border-radius: 50%;
+	background: #00a32a;
+}
