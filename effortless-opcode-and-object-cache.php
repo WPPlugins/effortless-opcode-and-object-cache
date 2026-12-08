@@ -2,7 +2,7 @@
 /**
  * Plugin Name: EffortLess Opcode and Object Cache
  * Description: Shows whether PHP OPcache and a persistent object cache are active, can switch OPcache off through .user.ini where the host allows it, and installs an object cache drop-in for Redis, Memcached, APCu or files.
- * Version: 1.0.10
+ * Version: 1.0.12
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: domclic
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ELOOC_VERSION', '1.0.10' );
+define( 'ELOOC_VERSION', '1.0.12' );
 define( 'ELOOC_FILE', __FILE__ );
 define( 'ELOOC_DIR', __DIR__ . '/' );
 

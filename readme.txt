@@ -3,8 +3,8 @@ Contributors: domclic
 Donate link: https://id7.dev/donate/
 Tags: opcache, object cache, redis, memcached, apcu
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 1.0.10
+Tested up to: 7.2
+Stable tag: 1.0.12
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -106,6 +106,12 @@ Keys start with a random salt created for this installation, so two installation
 The plugin connects only to the Redis or Memcached server that you enter on its settings page, from your own web server. No data is sent to a third party. The "Support the development" notice contains a link to https://id7.dev/donate/ that opens only when you click it.
 
 == Changelog ==
+
+= 1.0.12 =
+* Change: tested against WordPress 7.2 and the "Tested up to" header updated to 7.2. No functional changes.
+
+= 1.0.11 =
+* Change: reviewed against the WordPress 7.2 media changes (client-side image upload processing, cross-origin isolation, animated sub-sizes). No functional changes were needed.
 
 = 1.0.10 =
 * The short description is within the 150 characters the directory shows.
