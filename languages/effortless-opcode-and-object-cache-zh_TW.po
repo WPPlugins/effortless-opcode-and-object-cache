@@ -1,0 +1,376 @@
+# Translation of EffortLess Opcode and Object Cache
+msgid ""
+msgstr ""
+"Project-Id-Version: EffortLess Opcode and Object Cache 1.0.13\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/effortless-opcode-and-object-cache\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-10-20 00:00+0000\n"
+"Language: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: effortless-opcode-and-object-cache\n"
+
+#. translators: 1: cache hits, 2: cache misses.
+#: includes/class-elooc-admin.php:471
+msgid "%1$d hits, %2$d misses"
+msgstr "命中 %1$d 次，未命中 %2$d 次"
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:631
+msgid "%s is active. It takes effect on the next page load."
+msgstr "%s 已啟用，將在下次載入頁面時生效。"
+
+#. translators: %s: name of the backend that is active.
+#: includes/class-elooc-admin.php:443
+msgid "%s is currently active. Activating this one switches to it."
+msgstr "目前啟用的是 %s。啟用此項會切換到它。"
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:649
+msgid "%s works: a test value was stored and read back. The settings were saved."
+msgstr "%s 運作正常：已儲存並讀回一個測試值。設定已儲存。"
+
+#: includes/class-elooc-admin.php:515
+msgid "(unchanged)"
+msgstr "（未變更）"
+
+#: includes/class-elooc-admin.php:368
+msgid "A .user.ini file can only switch OPcache off. PHP does not allow it to be switched on after the server started with it off, so if OPcache is switched off, turn it on in php.ini or at the host, then remove the plugin's line here."
+msgstr ".user.ini 檔案只能關閉 OPcache。若伺服器啟動時 OPcache 已關閉，PHP 不允許之後再將它開啟；因此如果 OPcache 已關閉，請在 php.ini 或主機端開啟，然後在這裡移除外掛的那一行。"
+
+#: includes/class-elooc-admin.php:505
+msgid "A host name, an address, tls://host, or the path of a Unix socket (then the port is ignored)."
+msgstr "主機名稱、位址、tls://host，或 Unix socket 的路徑（此時會忽略連接埠）。"
+
+#: includes/class-elooc-admin.php:435
+msgid "A persistent object cache keeps results of database queries between page loads. WordPress core only caches within one request. The plugin writes a drop-in file, wp-content/object-cache.php; only one backend can be active at a time. If the cache server stops answering, WordPress carries on without persistence."
+msgstr "持久性物件快取會在不同頁面載入之間保留資料庫查詢的結果。WordPress 核心只會在單次請求內快取。外掛會寫入 drop-in 檔案 wp-content/object-cache.php；同一時間只能啟用一種後端。若快取伺服器停止回應，WordPress 會在沒有持久性的情況下繼續運作。"
+
+#: includes/class-elooc-tester.php:86
+msgid "A test file could not be written to the cache folder."
+msgstr "無法在快取資料夾寫入測試檔案。"
+
+#: includes/class-elooc-tester.php:92
+msgid "APCu is installed but not enabled for this PHP process (apc.enabled, and apc.enable_cli for command line)."
+msgstr "APCu 已安裝，但未對此 PHP 程序啟用（apc.enabled；命令列則為 apc.enable_cli）。"
+
+#: includes/class-elooc-admin.php:529
+msgid "APCu lives in the memory of one web server pool and is not shared between servers. It has no settings. WP-CLI and other command line runs use separate APCu memory; when they change content, the cache is flushed on the next web request."
+msgstr "APCu 存在於單一網頁伺服器程序池的記憶體中，不會在多台伺服器之間共用，也沒有任何設定。WP-CLI 與其他命令列執行使用另一塊 APCu 記憶體；當它們變更內容時，快取會在下一次網頁要求時清除。"
+
+#: includes/class-elooc-admin.php:556
+msgid "Activate"
+msgstr "啟用"
+
+#: includes/class-elooc-admin.php:264 includes/class-elooc-admin.php:325 includes/class-elooc-admin.php:429
+msgid "Active"
+msgstr "已啟用"
+
+#: includes/class-elooc-admin.php:427
+msgid "Active, but the cache server is not reachable"
+msgstr "已啟用，但無法連線至快取伺服器"
+
+#: includes/class-elooc-dropin.php:122
+msgid "Another plugin or the host has already installed wp-content/object-cache.php. It was left untouched; remove it first if you want to use this plugin."
+msgstr "其他外掛或主機已安裝 wp-content/object-cache.php，已保持原狀；若要使用本外掛，請先將其移除。"
+
+#: includes/class-elooc-admin.php:438
+msgid "Another plugin or the host has installed wp-content/object-cache.php. This plugin will not replace it; remove that file first to use this one."
+msgstr "其他外掛或主機已安裝 wp-content/object-cache.php。此外掛不會取代它；若要使用本外掛，請先移除該檔案。"
+
+#: includes/class-elooc-admin.php:342
+msgid "Cached scripts"
+msgstr "已快取的腳本"
+
+#: includes/class-elooc-admin.php:235
+msgid "Caches"
+msgstr "快取"
+
+#: includes/class-elooc-tester.php:74
+msgid "Could not connect to the Memcached server."
+msgstr "無法連線至 Memcached 伺服器。"
+
+#: includes/class-elooc-tester.php:59
+msgid "Could not connect to the Redis server."
+msgstr "無法連線至 Redis 伺服器。"
+
+#: includes/class-elooc-admin.php:509
+msgid "Database"
+msgstr "資料庫"
+
+#: includes/class-elooc-admin.php:459 includes/class-elooc-admin.php:563
+msgid "Deactivate"
+msgstr "停用"
+
+#: includes/class-elooc-admin.php:384
+msgid "Deactivate OPcache"
+msgstr "停用 OPcache"
+
+#: includes/class-elooc-admin.php:89 includes/class-elooc-admin.php:105 includes/class-elooc-admin.php:222
+msgid "EffortLess Opcode and Object Cache"
+msgstr "EffortLess Opcode and Object Cache"
+
+#. translators: %s: cache folder.
+#: includes/class-elooc-admin.php:536
+msgid "Entries are stored as files in %s. That is slower than memory and mainly helps when database queries are slow, but it needs no PHP extension and satisfies the persistent object cache check."
+msgstr "項目會以檔案形式儲存在 %s。這比記憶體慢，主要在資料庫查詢緩慢時有幫助，但不需要任何 PHP 擴充功能，並能通過持久性物件快取的檢查。"
+
+#: includes/class-elooc-admin.php:547
+msgid "Entries saved without their own expiry are dropped after this long, so old data does not stay for ever. 1 to 30. Shared by all backends."
+msgstr "未設定自身到期時間的項目會在此期限後被捨棄，避免舊資料永久保留。範圍 1 至 30。所有後端共用。"
+
+#: includes/class-elooc-admin.php:160
+msgid "Files"
+msgstr "檔案"
+
+#: includes/class-elooc-admin.php:562
+msgid "Flush the cache"
+msgstr "清空快取"
+
+#: includes/class-elooc-admin.php:343
+msgid "Hit rate"
+msgstr "命中率"
+
+#: includes/class-elooc-admin.php:501 includes/class-elooc-admin.php:522
+msgid "Host and port"
+msgstr "主機與連接埠"
+
+#: includes/class-elooc-admin.php:352
+msgid "How to install it"
+msgstr "安裝方式"
+
+#: includes/class-elooc-admin.php:327
+msgid "Installed but switched off"
+msgstr "已安裝但已關閉"
+
+#: includes/class-elooc-admin.php:431
+msgid "Installed, not active"
+msgstr "已安裝，未啟用"
+
+#: includes/class-elooc-admin.php:466
+msgid "Last error"
+msgstr "最後的錯誤"
+
+#: includes/class-elooc-admin.php:230
+msgid "Manage them in Network Admin."
+msgstr "請至網路管理後台進行管理。"
+
+#: includes/class-elooc-admin.php:544
+msgid "Maximum age of an entry (days)"
+msgstr "項目的最長保存時間（天）"
+
+#: includes/class-elooc-admin.php:341
+msgid "Memory used / free"
+msgstr "已用／可用記憶體"
+
+#: includes/class-elooc-dropin.php:129
+msgid "No usable cache server was found. Install the Redis, Memcached or APCu PHP extension and start the server, then try again."
+msgstr "找不到可用的快取伺服器。請安裝 Redis、Memcached 或 APCu 的 PHP 擴充功能並啟動伺服器，然後再試一次。"
+
+#: includes/class-elooc-admin.php:329 includes/class-elooc-admin.php:425
+msgid "Not installed"
+msgstr "未安裝"
+
+#: includes/class-elooc-admin.php:156
+msgid "OPcache"
+msgstr "OPcache"
+
+#: includes/class-elooc-admin.php:333
+msgid "OPcache keeps compiled PHP code in memory so WordPress does not recompile every file on each request. It is a setting of the PHP installation: a plugin can only switch it off, and only when the extension is installed and the host reads .user.ini files."
+msgstr "OPcache는 컴파일된 PHP 코드를 메모리에 보관하여 WordPress가 요청마다 모든 파일을 다시 컴파일하지 않게 합니다. 이것은 PHP 설치의 설정이므로 플러그인은 끄기만 할 수 있으며, 확장이 설치되어 있고 호스트가 .user.ini 파일을 읽을 때만 가능합니다."
+
+#: includes/class-elooc-admin.php:356
+msgid "Once the extension is loaded, its status and the button to switch it off appear here."
+msgstr "擴充功能載入後，它的狀態與關閉按鈕會顯示在這裡。"
+
+#: includes/class-elooc-admin.php:90 includes/class-elooc-admin.php:106
+msgid "Opcode and Object Cache"
+msgstr "Opcode 與物件快取"
+
+#: includes/class-elooc-admin.php:339
+msgid "PHP"
+msgstr "PHP"
+
+#: includes/class-elooc-admin.php:321
+msgid "PHP OPcache"
+msgstr "PHP OPcache"
+
+#: includes/class-elooc-admin.php:513
+msgid "Password"
+msgstr "密碼"
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:419
+msgid "Persistent object cache: %s"
+msgstr "持久性物件快取：%s"
+
+#: includes/class-elooc-admin.php:504 includes/class-elooc-admin.php:525
+msgid "Port"
+msgstr "連接埠"
+
+#: includes/class-elooc-admin.php:387
+msgid "Remove the plugin's line"
+msgstr "移除外掛的設定行"
+
+#: includes/class-elooc-admin.php:516
+msgid "Remove the stored password"
+msgstr "移除已儲存的密碼"
+
+#: includes/class-elooc-admin.php:560
+msgid "Save and test the connection"
+msgstr "儲存並測試連線"
+
+#: includes/class-elooc-admin.php:556
+msgid "Save and update"
+msgstr "儲存並更新"
+
+#: includes/class-elooc-admin.php:358
+msgid "Switch on or off"
+msgstr "開啟或關閉"
+
+#: includes/class-elooc-user-ini.php:109
+msgid "The .user.ini file could not be changed."
+msgstr "無法變更 .user.ini 檔案。"
+
+#: includes/class-elooc-user-ini.php:93
+msgid "The .user.ini file could not be written. Check that PHP may write to the WordPress folder."
+msgstr "無法寫入 .user.ini 檔案。請確認 PHP 可寫入 WordPress 資料夾。"
+
+#: includes/class-elooc-admin.php:353
+msgid "The OPcache extension is not loaded, and a plugin cannot load it. Ask the host to enable it (most control panels have an \"OPcache\" or \"PHP extensions\" switch), or on your own server install the PHP package that provides it and add this to php.ini:"
+msgstr "OPcache 擴充功能尚未載入，外掛無法載入它。請向主機商要求啟用（多數控制面板都有「OPcache」或「PHP 擴充功能」開關），或在自己的伺服器上安裝提供它的 PHP 套件，並將以下內容加入 php.ini："
+
+#: includes/class-elooc-admin.php:669
+msgid "The OPcache extension is not loaded, so it cannot be switched."
+msgstr "未載入 OPcache 擴充功能，因此無法切換。"
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:452
+msgid "The PHP extension for %s is not loaded on this server, so it cannot be used. Ask the host to enable it, or use another tab."
+msgstr "此伺服器未載入 %s 的 PHP 擴充功能，因此無法使用。請向主機商要求啟用，或改用其他分頁。"
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:622
+msgid "The PHP extension for %s is not loaded, so it cannot be activated."
+msgstr "未載入 %s 的 PHP 擴充功能，因此無法啟用。"
+
+#. translators: %s: backend name.
+#: includes/class-elooc-tester.php:47
+msgid "The PHP extension for %s is not loaded."
+msgstr "未載入 %s 的 PHP 擴充功能。"
+
+#. translators: %s: path of the .user.ini file.
+#: includes/class-elooc-admin.php:365
+msgid "The button writes opcache.enable=0 to %s, between marker lines, and leaves the rest of that file as it is. PHP rereads the file about every five minutes (user_ini.cache_ttl), so reload this page afterwards. Hosts can lock the setting, in which case nothing changes."
+msgstr "按下按鈕後，會在 %s 中以標記行包住並寫入 opcache.enable=0，檔案的其餘內容維持不變。PHP 約每五分鐘重新讀取一次該檔案（user_ini.cache_ttl），因此之後請重新載入此頁面。主機可能鎖定此設定，這時不會有任何變化。"
+
+#: includes/class-elooc-admin.php:348
+msgid "The cache is full: raise opcache.memory_consumption or opcache.max_accelerated_files."
+msgstr "快取已滿：請調高 opcache.memory_consumption 或 opcache.max_accelerated_files。"
+
+#: includes/class-elooc-admin.php:660
+msgid "The cache server did not accept the flush. It is flushed on the next request that reaches the server."
+msgstr "快取伺服器未接受清除指令。下一個連到該伺服器的要求會再清除一次。"
+
+#: includes/class-elooc-admin.php:456
+msgid "The drop-in for this cache is still installed, so WordPress runs without persistence. Deactivate it to remove the file."
+msgstr "此快取的 drop-in 仍已安裝，因此 WordPress 在沒有持久性的情況下執行。請停用以移除該檔案。"
+
+#: includes/class-elooc-tester.php:82
+msgid "The folder wp-content/cache could not be created or is not writable."
+msgstr "無法建立 wp-content/cache 資料夾，或該資料夾不可寫入。"
+
+#: includes/class-elooc-dropin.php:177
+msgid "The installed object-cache.php was not written by this plugin, so it was left in place."
+msgstr "已安裝的 object-cache.php 並非由此外掛寫入，因此保持原狀。"
+
+#: includes/class-elooc-admin.php:678
+msgid "The line was removed from .user.ini."
+msgstr "已從 .user.ini 移除該設定行。"
+
+#: includes/class-elooc-admin.php:673
+msgid "The line was written to .user.ini. PHP rereads the file about every five minutes; reload this page then."
+msgstr "設定行已寫入 .user.ini。PHP 約每五分鐘重新讀取一次該檔案，請屆時重新載入此頁面。"
+
+#: includes/class-elooc-admin.php:641
+msgid "The object cache was deactivated and the drop-in removed."
+msgstr "物件快取已停用，drop-in 已移除。"
+
+#: includes/class-elooc-admin.php:658
+msgid "The object cache was flushed."
+msgstr "物件快取已清空。"
+
+#: includes/class-elooc-admin.php:517
+msgid "The password is stored in the plugin settings and written into wp-content/object-cache.php, which must load before the database."
+msgstr "密碼會儲存在外掛設定中，並寫入 wp-content/object-cache.php；該檔案必須在資料庫之前載入。"
+
+#: includes/class-elooc-admin.php:374
+msgid "The plugin's line in .user.ini sets opcache.enable=1. It has no effect that php.ini does not already have; it can be removed."
+msgstr "外掛寫在 .user.ini 中的那一行設定了 opcache.enable=1。它沒有任何 php.ini 尚未具備的效果，可以移除。"
+
+#: includes/class-elooc-admin.php:375
+msgid "The plugin's line in .user.ini switches OPcache off."
+msgstr "外掛寫入 .user.ini 的設定行會關閉 OPcache。"
+
+#: includes/class-elooc-tester.php:102
+msgid "The server accepted the connection but a stored value could not be read back."
+msgstr "伺服器接受了連線，但無法讀回已儲存的值。"
+
+#: includes/class-elooc-admin.php:651
+msgid "The settings were not saved."
+msgstr "設定未儲存。"
+
+#: includes/class-elooc-admin.php:360
+msgid "This PHP does not read .user.ini files (it is not running as CGI or FastCGI/FPM), so opcache.enable has to be changed in php.ini or at the host."
+msgstr "此 PHP 不會讀取 .user.ini 檔案（並非以 CGI 或 FastCGI/FPM 執行），因此必須在 php.ini 或主機端變更 opcache.enable。"
+
+#: includes/class-elooc-user-ini.php:88
+msgid "This PHP does not read .user.ini files (it needs to run as CGI or FastCGI/FPM)."
+msgstr "此 PHP 不會讀取 .user.ini 檔案（必須以 CGI 或 FastCGI/FPM 執行）。"
+
+#: includes/class-elooc-admin.php:637 includes/class-elooc-admin.php:663
+msgid "This cache is not the active one."
+msgstr "此快取不是目前啟用的快取。"
+
+#: includes/class-elooc-admin.php:228
+msgid "This page is read-only here: the caches are shared by the whole network."
+msgstr "此頁面在此為唯讀：快取由整個網路共用。"
+
+#: includes/class-elooc-admin.php:468
+msgid "This request"
+msgstr "本次請求"
+
+#: includes/class-elooc-admin.php:682
+msgid "Unknown action."
+msgstr "未知的操作。"
+
+#: includes/class-elooc-admin.php:610
+msgid "Unknown cache."
+msgstr "未知的快取。"
+
+#: includes/class-elooc-admin.php:579
+msgid "You do not have permission to do this."
+msgstr "您沒有執行此操作的權限。"
+
+#: includes/class-elooc-admin.php:209
+msgid "You do not have permission to view this page."
+msgstr "您沒有檢視此頁面的權限。"
+
+#: includes/class-elooc-dropin.php:180
+msgid "wp-content/object-cache.php could not be deleted. Delete it by hand."
+msgstr "無法刪除 wp-content/object-cache.php。請手動刪除。"
+
+#: includes/class-elooc-dropin.php:155
+msgid "wp-content/object-cache.php could not be written. Check that PHP may write to the wp-content folder."
+msgstr "無法寫入 wp-content/object-cache.php。請確認 PHP 可寫入 wp-content 資料夾。"
+
+#: effortless-opcode-and-object-cache.php
+msgctxt "Description of the plugin"
+msgid "Shows whether PHP OPcache and a persistent object cache are active, can switch OPcache off through .user.ini where the host allows it, and installs an object cache drop-in for Redis, Memcached, APCu or files."
+msgstr "顯示 PHP OPcache 與持久性物件快取是否啟用，在主機允許時可透過 .user.ini 關閉 OPcache，並為 Redis、Memcached、APCu 或檔案安裝物件快取 drop-in。"
+
+#: effortless-opcode-and-object-cache.php
+msgctxt "Plugin Name of the plugin"
+msgid "EffortLess Opcode and Object Cache"
+msgstr "EffortLess Opcode and Object Cache"

@@ -1,0 +1,376 @@
+# Translation of EffortLess Opcode and Object Cache
+msgid ""
+msgstr ""
+"Project-Id-Version: EffortLess Opcode and Object Cache 1.0.13\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/effortless-opcode-and-object-cache\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-10-20 00:00+0000\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: effortless-opcode-and-object-cache\n"
+
+#. translators: 1: cache hits, 2: cache misses.
+#: includes/class-elooc-admin.php:471
+msgid "%1$d hits, %2$d misses"
+msgstr "%1$d réussites, %2$d échecs"
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:631
+msgid "%s is active. It takes effect on the next page load."
+msgstr "%s est actif. Il prend effet au prochain chargement de page."
+
+#. translators: %s: name of the backend that is active.
+#: includes/class-elooc-admin.php:443
+msgid "%s is currently active. Activating this one switches to it."
+msgstr "%s est actuellement actif. L’activation de celui-ci bascule vers lui."
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:649
+msgid "%s works: a test value was stored and read back. The settings were saved."
+msgstr "%s fonctionne : une valeur de test a été enregistrée puis relue. Les réglages ont été enregistrés."
+
+#: includes/class-elooc-admin.php:515
+msgid "(unchanged)"
+msgstr "(inchangé)"
+
+#: includes/class-elooc-admin.php:368
+msgid "A .user.ini file can only switch OPcache off. PHP does not allow it to be switched on after the server started with it off, so if OPcache is switched off, turn it on in php.ini or at the host, then remove the plugin's line here."
+msgstr "Un fichier .user.ini ne peut que désactiver OPcache. PHP n’autorise pas son activation si le serveur a démarré avec OPcache désactivé ; si OPcache est désactivé, activez-le donc dans php.ini ou chez l’hébergeur, puis supprimez ici la ligne de l’extension."
+
+#: includes/class-elooc-admin.php:505
+msgid "A host name, an address, tls://host, or the path of a Unix socket (then the port is ignored)."
+msgstr "Un nom d’hôte, une adresse, tls://hôte ou le chemin d’un socket Unix (le port est alors ignoré)."
+
+#: includes/class-elooc-admin.php:435
+msgid "A persistent object cache keeps results of database queries between page loads. WordPress core only caches within one request. The plugin writes a drop-in file, wp-content/object-cache.php; only one backend can be active at a time. If the cache server stops answering, WordPress carries on without persistence."
+msgstr "Un cache d’objets persistant conserve les résultats des requêtes de base de données entre les chargements de page. Le cœur de WordPress ne met en cache qu’au sein d’une seule requête. L’extension écrit un fichier drop-in, wp-content/object-cache.php ; un seul moteur peut être actif à la fois. Si le serveur de cache cesse de répondre, WordPress continue sans persistance."
+
+#: includes/class-elooc-tester.php:86
+msgid "A test file could not be written to the cache folder."
+msgstr "Un fichier de test n’a pas pu être écrit dans le dossier de cache."
+
+#: includes/class-elooc-tester.php:92
+msgid "APCu is installed but not enabled for this PHP process (apc.enabled, and apc.enable_cli for command line)."
+msgstr "APCu est installé mais non activé pour ce processus PHP (apc.enabled, et apc.enable_cli pour la ligne de commande)."
+
+#: includes/class-elooc-admin.php:529
+msgid "APCu lives in the memory of one web server pool and is not shared between servers. It has no settings. WP-CLI and other command line runs use separate APCu memory; when they change content, the cache is flushed on the next web request."
+msgstr "APCu réside dans la mémoire d’un seul pool de serveur web et n’est pas partagé entre serveurs. Il n’a aucun réglage. WP-CLI et les autres exécutions en ligne de commande utilisent une mémoire APCu distincte ; lorsqu’elles modifient du contenu, le cache est vidé à la requête web suivante."
+
+#: includes/class-elooc-admin.php:556
+msgid "Activate"
+msgstr "Activer"
+
+#: includes/class-elooc-admin.php:264 includes/class-elooc-admin.php:325 includes/class-elooc-admin.php:429
+msgid "Active"
+msgstr "Actif"
+
+#: includes/class-elooc-admin.php:427
+msgid "Active, but the cache server is not reachable"
+msgstr "Actif, mais le serveur de cache est injoignable"
+
+#: includes/class-elooc-dropin.php:122
+msgid "Another plugin or the host has already installed wp-content/object-cache.php. It was left untouched; remove it first if you want to use this plugin."
+msgstr "Une autre extension ou l’hébergeur a déjà installé wp-content/object-cache.php. Il a été laissé intact ; supprimez-le d’abord si vous voulez utiliser cette extension."
+
+#: includes/class-elooc-admin.php:438
+msgid "Another plugin or the host has installed wp-content/object-cache.php. This plugin will not replace it; remove that file first to use this one."
+msgstr "Une autre extension ou l’hébergeur a installé wp-content/object-cache.php. Cette extension ne le remplacera pas ; supprimez d’abord ce fichier pour utiliser celle-ci."
+
+#: includes/class-elooc-admin.php:342
+msgid "Cached scripts"
+msgstr "Scripts en cache"
+
+#: includes/class-elooc-admin.php:235
+msgid "Caches"
+msgstr "Caches"
+
+#: includes/class-elooc-tester.php:74
+msgid "Could not connect to the Memcached server."
+msgstr "Impossible de se connecter au serveur Memcached."
+
+#: includes/class-elooc-tester.php:59
+msgid "Could not connect to the Redis server."
+msgstr "Impossible de se connecter au serveur Redis."
+
+#: includes/class-elooc-admin.php:509
+msgid "Database"
+msgstr "Base de données"
+
+#: includes/class-elooc-admin.php:459 includes/class-elooc-admin.php:563
+msgid "Deactivate"
+msgstr "Désactiver"
+
+#: includes/class-elooc-admin.php:384
+msgid "Deactivate OPcache"
+msgstr "Désactiver OPcache"
+
+#: includes/class-elooc-admin.php:89 includes/class-elooc-admin.php:105 includes/class-elooc-admin.php:222
+msgid "EffortLess Opcode and Object Cache"
+msgstr "EffortLess Opcode and Object Cache"
+
+#. translators: %s: cache folder.
+#: includes/class-elooc-admin.php:536
+msgid "Entries are stored as files in %s. That is slower than memory and mainly helps when database queries are slow, but it needs no PHP extension and satisfies the persistent object cache check."
+msgstr "Les entrées sont stockées sous forme de fichiers dans %s. C’est plus lent que la mémoire et cela aide surtout lorsque les requêtes de base de données sont lentes, mais cela ne nécessite aucune extension PHP et satisfait le contrôle du cache d’objets persistant."
+
+#: includes/class-elooc-admin.php:547
+msgid "Entries saved without their own expiry are dropped after this long, so old data does not stay for ever. 1 to 30. Shared by all backends."
+msgstr "Les entrées enregistrées sans expiration propre sont supprimées après cette durée, afin que les anciennes données ne restent pas indéfiniment. De 1 à 30. Partagé par tous les moteurs."
+
+#: includes/class-elooc-admin.php:160
+msgid "Files"
+msgstr "Fichiers"
+
+#: includes/class-elooc-admin.php:562
+msgid "Flush the cache"
+msgstr "Vider le cache"
+
+#: includes/class-elooc-admin.php:343
+msgid "Hit rate"
+msgstr "Taux de réussite"
+
+#: includes/class-elooc-admin.php:501 includes/class-elooc-admin.php:522
+msgid "Host and port"
+msgstr "Hôte et port"
+
+#: includes/class-elooc-admin.php:352
+msgid "How to install it"
+msgstr "Comment l’installer"
+
+#: includes/class-elooc-admin.php:327
+msgid "Installed but switched off"
+msgstr "Installé mais désactivé"
+
+#: includes/class-elooc-admin.php:431
+msgid "Installed, not active"
+msgstr "Installé, non actif"
+
+#: includes/class-elooc-admin.php:466
+msgid "Last error"
+msgstr "Dernière erreur"
+
+#: includes/class-elooc-admin.php:230
+msgid "Manage them in Network Admin."
+msgstr "Gérez-les dans l’administration du réseau."
+
+#: includes/class-elooc-admin.php:544
+msgid "Maximum age of an entry (days)"
+msgstr "Âge maximal d’une entrée (jours)"
+
+#: includes/class-elooc-admin.php:341
+msgid "Memory used / free"
+msgstr "Mémoire utilisée / libre"
+
+#: includes/class-elooc-dropin.php:129
+msgid "No usable cache server was found. Install the Redis, Memcached or APCu PHP extension and start the server, then try again."
+msgstr "Aucun serveur de cache utilisable n’a été trouvé. Installez l’extension PHP Redis, Memcached ou APCu et démarrez le serveur, puis réessayez."
+
+#: includes/class-elooc-admin.php:329 includes/class-elooc-admin.php:425
+msgid "Not installed"
+msgstr "Non installé"
+
+#: includes/class-elooc-admin.php:156
+msgid "OPcache"
+msgstr "OPcache"
+
+#: includes/class-elooc-admin.php:333
+msgid "OPcache keeps compiled PHP code in memory so WordPress does not recompile every file on each request. It is a setting of the PHP installation: a plugin can only switch it off, and only when the extension is installed and the host reads .user.ini files."
+msgstr "OPcache garde le code PHP compilé en mémoire pour que WordPress ne recompile pas chaque fichier à chaque requête. C’est un réglage de l’installation PHP : une extension ne peut que le désactiver, et seulement si l’extension PHP est installée et que l’hébergeur lit les fichiers .user.ini."
+
+#: includes/class-elooc-admin.php:356
+msgid "Once the extension is loaded, its status and the button to switch it off appear here."
+msgstr "Une fois l’extension chargée, son état et le bouton pour la désactiver apparaissent ici."
+
+#: includes/class-elooc-admin.php:90 includes/class-elooc-admin.php:106
+msgid "Opcode and Object Cache"
+msgstr "Cache d’opcode et d’objets"
+
+#: includes/class-elooc-admin.php:339
+msgid "PHP"
+msgstr "PHP"
+
+#: includes/class-elooc-admin.php:321
+msgid "PHP OPcache"
+msgstr "PHP OPcache"
+
+#: includes/class-elooc-admin.php:513
+msgid "Password"
+msgstr "Mot de passe"
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:419
+msgid "Persistent object cache: %s"
+msgstr "Cache d’objets persistant : %s"
+
+#: includes/class-elooc-admin.php:504 includes/class-elooc-admin.php:525
+msgid "Port"
+msgstr "Port"
+
+#: includes/class-elooc-admin.php:387
+msgid "Remove the plugin's line"
+msgstr "Supprimer la ligne de l’extension"
+
+#: includes/class-elooc-admin.php:516
+msgid "Remove the stored password"
+msgstr "Supprimer le mot de passe enregistré"
+
+#: includes/class-elooc-admin.php:560
+msgid "Save and test the connection"
+msgstr "Enregistrer et tester la connexion"
+
+#: includes/class-elooc-admin.php:556
+msgid "Save and update"
+msgstr "Enregistrer et mettre à jour"
+
+#: includes/class-elooc-admin.php:358
+msgid "Switch on or off"
+msgstr "Activer ou désactiver"
+
+#: includes/class-elooc-user-ini.php:109
+msgid "The .user.ini file could not be changed."
+msgstr "Le fichier .user.ini n’a pas pu être modifié."
+
+#: includes/class-elooc-user-ini.php:93
+msgid "The .user.ini file could not be written. Check that PHP may write to the WordPress folder."
+msgstr "Le fichier .user.ini n’a pas pu être écrit. Vérifiez que PHP peut écrire dans le dossier WordPress."
+
+#: includes/class-elooc-admin.php:353
+msgid "The OPcache extension is not loaded, and a plugin cannot load it. Ask the host to enable it (most control panels have an \"OPcache\" or \"PHP extensions\" switch), or on your own server install the PHP package that provides it and add this to php.ini:"
+msgstr "L’extension OPcache n’est pas chargée et une extension WordPress ne peut pas la charger. Demandez à l’hébergeur de l’activer (la plupart des panneaux de contrôle ont un commutateur « OPcache » ou « Extensions PHP »), ou, sur votre propre serveur, installez le paquet PHP qui la fournit et ajoutez ceci à php.ini :"
+
+#: includes/class-elooc-admin.php:669
+msgid "The OPcache extension is not loaded, so it cannot be switched."
+msgstr "L’extension OPcache n’est pas chargée ; elle ne peut donc pas être basculée."
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:452
+msgid "The PHP extension for %s is not loaded on this server, so it cannot be used. Ask the host to enable it, or use another tab."
+msgstr "L’extension PHP pour %s n’est pas chargée sur ce serveur ; elle ne peut donc pas être utilisée. Demandez à l’hébergeur de l’activer ou utilisez un autre onglet."
+
+#. translators: %s: backend name.
+#: includes/class-elooc-admin.php:622
+msgid "The PHP extension for %s is not loaded, so it cannot be activated."
+msgstr "L’extension PHP pour %s n’est pas chargée ; elle ne peut donc pas être activée."
+
+#. translators: %s: backend name.
+#: includes/class-elooc-tester.php:47
+msgid "The PHP extension for %s is not loaded."
+msgstr "L’extension PHP pour %s n’est pas chargée."
+
+#. translators: %s: path of the .user.ini file.
+#: includes/class-elooc-admin.php:365
+msgid "The button writes opcache.enable=0 to %s, between marker lines, and leaves the rest of that file as it is. PHP rereads the file about every five minutes (user_ini.cache_ttl), so reload this page afterwards. Hosts can lock the setting, in which case nothing changes."
+msgstr "Le bouton écrit opcache.enable=0 dans %s, entre des lignes repères, et laisse le reste du fichier tel quel. PHP relit le fichier environ toutes les cinq minutes (user_ini.cache_ttl) ; rechargez donc cette page ensuite. Les hébergeurs peuvent verrouiller ce réglage, auquel cas rien ne change."
+
+#: includes/class-elooc-admin.php:348
+msgid "The cache is full: raise opcache.memory_consumption or opcache.max_accelerated_files."
+msgstr "Le cache est plein : augmentez opcache.memory_consumption ou opcache.max_accelerated_files."
+
+#: includes/class-elooc-admin.php:660
+msgid "The cache server did not accept the flush. It is flushed on the next request that reaches the server."
+msgstr "Le serveur de cache n’a pas accepté la purge. Il sera vidé à la prochaine requête qui atteint le serveur."
+
+#: includes/class-elooc-admin.php:456
+msgid "The drop-in for this cache is still installed, so WordPress runs without persistence. Deactivate it to remove the file."
+msgstr "Le drop-in de ce cache est toujours installé ; WordPress fonctionne donc sans persistance. Désactivez-le pour supprimer le fichier."
+
+#: includes/class-elooc-tester.php:82
+msgid "The folder wp-content/cache could not be created or is not writable."
+msgstr "Le dossier wp-content/cache n’a pas pu être créé ou n’est pas accessible en écriture."
+
+#: includes/class-elooc-dropin.php:177
+msgid "The installed object-cache.php was not written by this plugin, so it was left in place."
+msgstr "Le fichier object-cache.php installé n’a pas été écrit par cette extension ; il a donc été laissé en place."
+
+#: includes/class-elooc-admin.php:678
+msgid "The line was removed from .user.ini."
+msgstr "La ligne a été supprimée de .user.ini."
+
+#: includes/class-elooc-admin.php:673
+msgid "The line was written to .user.ini. PHP rereads the file about every five minutes; reload this page then."
+msgstr "La ligne a été écrite dans .user.ini. PHP relit le fichier environ toutes les cinq minutes ; rechargez cette page à ce moment-là."
+
+#: includes/class-elooc-admin.php:641
+msgid "The object cache was deactivated and the drop-in removed."
+msgstr "Le cache d’objets a été désactivé et le drop-in supprimé."
+
+#: includes/class-elooc-admin.php:658
+msgid "The object cache was flushed."
+msgstr "Le cache d’objets a été vidé."
+
+#: includes/class-elooc-admin.php:517
+msgid "The password is stored in the plugin settings and written into wp-content/object-cache.php, which must load before the database."
+msgstr "Le mot de passe est enregistré dans les réglages de l’extension et écrit dans wp-content/object-cache.php, qui doit se charger avant la base de données."
+
+#: includes/class-elooc-admin.php:374
+msgid "The plugin's line in .user.ini sets opcache.enable=1. It has no effect that php.ini does not already have; it can be removed."
+msgstr "La ligne de l’extension dans .user.ini définit opcache.enable=1. Elle n’a aucun effet que php.ini n’ait déjà ; elle peut être supprimée."
+
+#: includes/class-elooc-admin.php:375
+msgid "The plugin's line in .user.ini switches OPcache off."
+msgstr "La ligne de l’extension dans .user.ini désactive OPcache."
+
+#: includes/class-elooc-tester.php:102
+msgid "The server accepted the connection but a stored value could not be read back."
+msgstr "Le serveur a accepté la connexion mais une valeur enregistrée n’a pas pu être relue."
+
+#: includes/class-elooc-admin.php:651
+msgid "The settings were not saved."
+msgstr "Les réglages n’ont pas été enregistrés."
+
+#: includes/class-elooc-admin.php:360
+msgid "This PHP does not read .user.ini files (it is not running as CGI or FastCGI/FPM), so opcache.enable has to be changed in php.ini or at the host."
+msgstr "Ce PHP ne lit pas les fichiers .user.ini (il ne s’exécute pas en CGI ou FastCGI/FPM) ; opcache.enable doit donc être modifié dans php.ini ou chez l’hébergeur."
+
+#: includes/class-elooc-user-ini.php:88
+msgid "This PHP does not read .user.ini files (it needs to run as CGI or FastCGI/FPM)."
+msgstr "Ce PHP ne lit pas les fichiers .user.ini (il doit s’exécuter en CGI ou FastCGI/FPM)."
+
+#: includes/class-elooc-admin.php:637 includes/class-elooc-admin.php:663
+msgid "This cache is not the active one."
+msgstr "Ce cache n’est pas le cache actif."
+
+#: includes/class-elooc-admin.php:228
+msgid "This page is read-only here: the caches are shared by the whole network."
+msgstr "Cette page est en lecture seule ici : les caches sont partagés par tout le réseau."
+
+#: includes/class-elooc-admin.php:468
+msgid "This request"
+msgstr "Cette requête"
+
+#: includes/class-elooc-admin.php:682
+msgid "Unknown action."
+msgstr "Action inconnue."
+
+#: includes/class-elooc-admin.php:610
+msgid "Unknown cache."
+msgstr "Cache inconnu."
+
+#: includes/class-elooc-admin.php:579
+msgid "You do not have permission to do this."
+msgstr "Vous n’avez pas l’autorisation d’effectuer cette action."
+
+#: includes/class-elooc-admin.php:209
+msgid "You do not have permission to view this page."
+msgstr "Vous n’avez pas l’autorisation d’afficher cette page."
+
+#: includes/class-elooc-dropin.php:180
+msgid "wp-content/object-cache.php could not be deleted. Delete it by hand."
+msgstr "Impossible de supprimer wp-content/object-cache.php. Supprimez-le manuellement."
+
+#: includes/class-elooc-dropin.php:155
+msgid "wp-content/object-cache.php could not be written. Check that PHP may write to the wp-content folder."
+msgstr "Impossible d’écrire wp-content/object-cache.php. Vérifiez que PHP peut écrire dans le dossier wp-content."
+
+#: effortless-opcode-and-object-cache.php
+msgctxt "Description of the plugin"
+msgid "Shows whether PHP OPcache and a persistent object cache are active, can switch OPcache off through .user.ini where the host allows it, and installs an object cache drop-in for Redis, Memcached, APCu or files."
+msgstr "Indique si PHP OPcache et un cache d’objets persistant sont actifs, peut désactiver OPcache via .user.ini lorsque l’hébergeur le permet, et installe un drop-in de cache d’objets pour Redis, Memcached, APCu ou fichiers."
+
+#: effortless-opcode-and-object-cache.php
+msgctxt "Plugin Name of the plugin"
+msgid "EffortLess Opcode and Object Cache"
+msgstr "EffortLess Opcode and Object Cache"
